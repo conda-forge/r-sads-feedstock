@@ -3,7 +3,7 @@
 
 package:
   name: r-sads
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 67ee6faede81b1161b8bf8e3b606c33f10d2e24d8ace7d54a78e9cb022a9099d
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
